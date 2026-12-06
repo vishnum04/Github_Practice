@@ -6,3 +6,5 @@ This is a readme file
 -GitHub
 -VS Code
 -Java
+
+Some new features are going to be add.
