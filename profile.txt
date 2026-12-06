@@ -1,0 +1,5 @@
+User Profile Feature
+
+Name: Developer
+Role: Software Developer
+Feature: Profile Management
